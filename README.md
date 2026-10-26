@@ -1,4 +1,4 @@
-# **RT.BELL Control System - Complete Project Description**
+# **RT.BELL Control System - Complete Project Description**(RT stand for REMOTE CONTROL)
 
 ## **1. PROJECT OVERVIEW**
 
