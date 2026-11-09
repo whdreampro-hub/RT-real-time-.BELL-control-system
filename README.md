@@ -2,7 +2,7 @@
 
 ## **1. PROJECT OVERVIEW**
 
-**RT.BELL** (Real-Time Bell Control System) is a modern, web-based automation solution designed to replace traditional manual bell ringing systems in educational institutions, corporate offices, factories, and religious centers. The system combines the reliability of physical hardware with the flexibility of cloud-based management, allowing administrators to control bell schedules remotely in real-time.
+**RT.BELL** (Real-Time Bell Control System) is a modern, web-based automation solution designed to replace traditional manual bell ringing systems in educational institutions, corporate offices, factories, and religious centers. The system combines the reliability of physical hardware with the flexibility of cloud-based management, allowing administrators to control bell schedules remotely in real-time
 
 Unlike conventional timer-based systems, RT.BELL provides a hybrid approach where schedules can be programmed digitally but also overridden manually through a physical button interface. This ensures redundancy and flexibility in critical environments where bells mark important transitions (class changes, shift starts/ends, prayer times, etc.).
 
