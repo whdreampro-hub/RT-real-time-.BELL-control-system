@@ -1,5 +1,8 @@
 # **RT.BELL Control System - Complete Project Description**(RT stand for REMOTE CONTROL)
 
+> **Electrical safety — mains voltage can cause fatal injury or fire.** The relay and bell wiring described in this guide may involve hazardous AC mains. Have all mains-side design, wiring, enclosure, earthing, fusing, and inspection performed by a qualified electrician in accordance with local electrical codes. Disconnect and verify isolation before any wiring work. Never connect mains voltage directly to an ESP32, Raspberry Pi, GPIO pin, or low-voltage breadboard. Test control logic with an isolated low-voltage load first; software controls are not a substitute for physical electrical protection.
+
+
 ## **1. PROJECT OVERVIEW**
 
 **RT.BELL** (Real-Time Bell Control System) is a modern, web-based automation solution designed to replace traditional manual bell ringing systems in educational institutions, corporate offices, factories, and religious centers. The system combines the reliability of physical hardware with the flexibility of cloud-based management, allowing administrators to control bell schedules remotely in real-time
